@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crud practise</title>
+  <link rel="stylesheet" href="./css/login.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Onlayn do‘kon 🛍️</h1>
+    
+    <h2>Mahsulotlar</h2>
+
+    <div id="product-list" class="product-grid"></div>
+
+    <hr />
+
+    <h2>Savat</h2>
+    <table id="cart-table">
+      <thead>
+        <tr>
+          <th>Mahsulot</th>
+          <th>Narxi</th>
+          <th>Miqdori</th>
+          <th>Umumiy</th>
+          <th>Amallar</th>
+        </tr>
+      </thead>
+      <tbody id="cart-items"></tbody>
+    </table>
+
+    <div class="cart-summary">
+      <h3>Jami: <span id="total-price">0.00</span> USD</h3>
+    </div>
+  </div>
+
+  <script src="./js/login.js"></script>
+</body>
+</html>
