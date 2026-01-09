@@ -1,41 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Crud practise</title>
-  <link rel="stylesheet" href="./css/login.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOP.CO LOGIN</title>
+  <link rel="stylesheet" href="./css/login.css">
 </head>
 <body>
+    <div class="container">
 
-  <div class="container">
-    <h1>Onlayn do‘kon 🛍️</h1>
-    
-    <h2>Mahsulotlar</h2>
+  <div class="login">
+ 
+      
+    <h1>SHOP.CO</h1>
+   
 
-    <div id="product-list" class="product-grid"></div>
-
-    <hr />
-
-    <h2>Savat</h2>
-    <table id="cart-table">
-      <thead>
-        <tr>
-          <th>Mahsulot</th>
-          <th>Narxi</th>
-          <th>Miqdori</th>
-          <th>Umumiy</th>
-          <th>Amallar</th>
-        </tr>
-      </thead>
-      <tbody id="cart-items"></tbody>
-    </table>
-
-    <div class="cart-summary">
-      <h3>Jami: <span id="total-price">0.00</span> USD</h3>
+    <h3 class="in">Sign In</h3>
+    <p class="p">Enter your credentials to access your account</p>
+    <div class="inputs">
+      <label class="label" for="email">Email</label>
+      <input id="email" type="email" placeholder="Enter your email">
     </div>
+    <div class="inputs">
+      <label class="label" for="password">Password</label>
+      <input id="password" type="password" placeholder="Enter your Password">
+    </div>
+     <button class="sign" onclick="addOrUpdate()">  Save & Go to Result</button>
+    <p class="bottom_part">Forgot your password?<span class="yellow"> Reset Password</span></p>
   </div>
 
+
+
+
+  </div>
   <script src="./js/login.js"></script>
 </body>
 </html>

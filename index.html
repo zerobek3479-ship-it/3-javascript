@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>SHOP.CO</title>
     <link rel="stylesheet" href="./css/style.css" />
     <link
       rel="stylesheet"
@@ -19,43 +19,59 @@
         <p class="start_p">
           Sign up and get 20% off to your first order.
           <span style="color: #ffffff"
-            ><a class="now" href="/">Sign Up Now</a></span
+            ><a class="now" href="./login.html">Sign Up Now</a></span
           >
         </p>
         <p class="start_pp">X</p>
       </div>
-      <header>
-        <h3 class="logo">SHOP.CO</h3>
-        <nav>
-          <ul class="navigator">
-            <select id="choose">
-              <option value="">shop</option>
-            </select>
-            <li>
-              <a class="nav_links" href="/">On Sale</a>
-            </li>
-            <li>
-              <a class="nav_links" href="/">New Arrivals</a>
-            </li>
-            <li>
-              <a class="nav_links" href="/">Brands</a>
-            </li>
-          </ul>
-        </nav>
-        <input
-          class="search"
-          type="text"
-          placeholder="Search for products..."
-        />
-        <div class="icons">
-          <button id="cart" class="cart">
-            <a href="./login.html"><i class="fa-solid fa-cart-shopping"></i></a>
-          </button>
-          <button class="user">
-            <i class="fa-regular fa-circle-user"></i>
-          </button>
-        </div>
-      </header>
+     <header>
+  <div class="header-container">
+    <button class="menu-toggle" id="menuToggle">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <h3 class="logo">SHOP.CO</h3>
+    
+    <nav id="navMenu">
+      <ul class="navigator">
+        <li>
+          <select id="choose">
+            <option value="">Shop</option>
+          </select>
+        </li>
+        <li><a class="nav_links" href="#">On Sale</a></li>
+        <li><a class="nav_links" href="#">New Arrivals</a></li>
+        <li><a class="nav_links" href="#">Brands</a></li>
+      </ul>
+
+      <div class="search-wrapper">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input class="search" type="text" placeholder="Search for products..." />
+      </div>
+    </nav>
+
+    <div class="icons">
+      <button id="cartBtn" class="icon-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cartCount">0</span>
+      </button>
+      <button class="icon-btn">
+        <i class="fa-regular fa-circle-user"></i>
+      </button>
+    </div>
+  </div>
+
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <div class="total-section">
+        <p>Total: <b>$<span id="totalPrice">0</span></b></p>
+      </div>
+    </div>
+  </div>
+</header>
       <div class="wrapper">
         <div class="wrapper_in">
           <div class="wrapper_text">
@@ -65,7 +81,7 @@
             designed to bring out your individuality and cater to your sense of
             style.
           </p>
-          <button>Shop Now</button>
+          <button class="shopping">Shop Now</button>
         </div>
         <div class="rating">
           <div class="counts">
@@ -82,7 +98,7 @@
           </div>
         </div>
       </div>
-        
+        <img class="models" src="./images/photo_2026-01-08_10-40-02.jpg" alt="assa">
       </div>
 
       <div class="wrapper_line">
@@ -103,47 +119,47 @@
                 <img src="./images/Frame 35.png" alt="rating" />
               </div>
               <div class="add_to_cart">
-                <p>$120</p>
-                <button style="cursor: pointer;"  class="add"><a href="./login.html">ADD</a></button>
+                <p>$240</p>
+                <button onclick="addToCart('T-SHIRT WITH TAPE DETAILS', 120)" class="add">ADD</button>
               </div>
             </div>
           </div>
           <div class="carts">
             <img src="./images/Frame 33.png" alt="kiyim" />
             <div class="carts_text">
-              <p class="carts_h3">T-SHIRT WITH TAPE DETAILS</p>
+              <p class="carts_h3">SKINNY FIT JEANS</p>
               <div class="rating_num">
                 <img src="./images/Frame 35.png" alt="rating" />
               </div>
               <div class="add_to_cart">
-                <p>$120</p>
-                <button id="add" class="add">ADD</button>
+                <p>$130 </p>
+                <button onclick="addToCart('SKINNY FIT JEANS', 120)" class="add">ADD</button>
               </div>
             </div>
           </div>
           <div class="carts">
             <img src="./images/Frame 34.png" alt="kiyim" />
             <div class="carts_text">
-              <p class="carts_h3">T-SHIRT WITH TAPE DETAILS</p>
+              <p class="carts_h3">CHECKERED SHIRT</p>
               <div class="rating_num">
                 <img src="./images/Frame 35.png" alt="rating" />
               </div>
               <div class="add_to_cart">
-                <p>$120</p>
-                <button id="add" class="add">ADD</button>
+                <p>$212</p>
+                    <button onclick="addToCart('CHECKERED SHIRT', 120)" class="add">ADD</button>
               </div>
             </div>
           </div>
           <div class="carts">
             <img src="./images/Frame 38.png" alt="kiyim" />
             <div class="carts_text">
-              <p class="carts_h3">T-SHIRT WITH TAPE DETAILS</p>
+              <p class="carts_h3">SLEEVE STRIPED T-SHIRT</p>
               <div class="rating_num">
                 <img src="./images/Frame 35.png" alt="rating" />
               </div>
               <div class="add_to_cart">
-                <p>$120</p>
-                <button id="add" class="add">ADD</button>
+                <p>$145</p>
+                  <button onclick="addToCart('SLEEVE STRIPED T-SHIRT', 120)" class="add">ADD</button>
               </div>
             </div>
           </div>
@@ -158,13 +174,13 @@
           <div class="carts">
             <img src="./images/Frame 32 (1).png" alt="kiyim" />
             <div class="carts_text">
-              <p class="carts_h3">T-SHIRT WITH TAPE DETAILS</p>
+              <p class="carts_h3">VERTICAL STRIPED SHIRT</p>
               <div class="rating_num">
                 <img src="./images/Frame 35.png" alt="rating" />
               </div>
               <div class="add_to_cart">
-                <p>$120</p>
-                <button id="add" class="add">ADD</button>
+                <p>$80</p>
+                  <button onclick="addToCart('VERTICAL STRIPED SHIRT', 120)" class="add">ADD</button>
               </div>
             </div>
           </div>
@@ -176,8 +192,8 @@
                 <img src="./images/Frame 35.png" alt="rating" />
               </div>
               <div class="add_to_cart">
-                <p>$120</p>
-                <button id="add" class="add">ADD</button>
+                <p>$210</p>
+                 <button onclick="addToCart('COURAGE GRAPHIC T-SHIRT', 120)" class="add">ADD</button>
               </div>
             </div>
           </div>
@@ -190,7 +206,7 @@
               </div>
               <div class="add_to_cart">
                 <p>$120</p>
-                <button id="add" class="add">ADD</button>
+                <button onclick="addToCart('LOOSE FIT BERMUDA SHORTS', 120)" class="add">ADD</button>
               </div>
             </div>
           </div>
@@ -203,7 +219,7 @@
               </div>
               <div class="add_to_cart">
                 <p>$120</p>
-                <button id="add" class="add">ADD</button>
+                 <button onclick="addToCart('FADED SKINNY JEANS', 120)" class="add">ADD</button>
               </div>
             </div>
           </div>
@@ -330,7 +346,8 @@
               </button>
             </div>
           </div>
-          <div class="footer_cart">
+         <div class="footer_both">
+           <div class="footer_cart">
             <h3>Company</h3>
             <p>About</p>
             <p>Features</p>
@@ -344,20 +361,23 @@
             <p>Works</p>
             <p>Career</p>
           </div>
-          <div class="footer_cart">
-            <h3>FAQ</h3>
+        </div>
+         <div class="footer_both">
+           <div class="footer_cart">
+            <h3>Company</h3>
             <p>About</p>
             <p>Features</p>
             <p>Works</p>
             <p>Career</p>
           </div>
           <div class="footer_cart">
-            <h3>Resources</h3>
+            <h3>Help</h3>
             <p>About</p>
             <p>Features</p>
             <p>Works</p>
             <p>Career</p>
           </div>
+        </div>  
         </div>
   <hr>
           <div class="footer_bottom">
@@ -385,6 +405,7 @@
     <!-- <i class="fa-brands fa-facebook"></i> -->
     <!-- <i class="fa-brands fa-github"></i> -->
     <!-- <i class="fa-brands fa-twitter"></i> -->
+     <!-- <i class="fa-solid fa-list"></i> -->
 
     <script src="./js/index.js"></script>
   </body>
